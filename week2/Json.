@@ -1,0 +1,14 @@
+[
+  {"id": 1, "subject": "Refund not received", "body": "I returned my order, refund not received yet", "customer_email": "priya@gmail.com", "order_id": "ORD-1001"},
+  {"id": 2, "subject": "Order not delivered", "body": "My order is showing delivered but I did not receive it", "customer_email": "rahul@gmail.com", "order_id": "ORD-1002"},
+  {"id": 3, "subject": "App crashing", "body": "App crashes when I try to open checkout page", "customer_email": "sneha@gmail.com", "order_id": "ORD-1003"},
+  {"id": 4, "subject": "Wrong item received", "body": "I ordered blue shirt but got red shirt", "customer_email": "aman@gmail.com", "order_id": "ORD-1004"},
+  {"id": 5, "subject": "Payment failed", "body": "Payment deducted but order not confirmed, need refund", "customer_email": "neha@gmail.com", "order_id": "ORD-1005"},
+  {"id": 6, "subject": "Refund for return", "body": "I returned product, need refund", "customer_email": "vikas@gmail.com", "order_id": "ORD-1006"},
+  {"id": 7, "subject": "Order delayed", "body": "My order is delayed, not delivered yet", "customer_email": "pooja@gmail.com", "order_id": "ORD-1007"},
+  {"id": 8, "subject": "Damaged product", "body": "Product delivered damaged, need replacement", "customer_email": "arjun@gmail.com", "order_id": "ORD-1008"},
+  {"id": 9, "subject": "Refund late", "body": "Refund pending for 12 days", "customer_email": "kavita@gmail.com", "order_id": "ORD-1009"},
+  {"id": 10, "subject": "App not opening", "body": "App not opening after update", "customer_email": "rohit@gmail.com", "order_id": "ORD-1010"},
+  {"id": 11, "subject": "Payment deducted", "body": "Payment deducted, refund needed", "customer_email": "simran@gmail.com", "order_id": "ORD-1011"},
+  {"id": 12, "subject": "Confusing ticket - help help help", "body": "help help help refund order crash app payment delivered confusing", "customer_email": "test@gmail.com", "order_id": "ORD-9999"}
+]
